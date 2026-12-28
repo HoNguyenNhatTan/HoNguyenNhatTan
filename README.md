@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/hnntan06"><img src="./assets/social/linkedin.svg" height="38" alt="LinkedIn" /></a>
+  <a href="mailto:nhattan787906@gmail.com"><img src="./assets/social/gmail.svg" height="38" alt="Email me on Gmail" /></a>
   <a href="https://www.facebook.com/nhattan.honguyen.5"><img src="./assets/social/facebook.svg" height="38" alt="Facebook" /></a>
   <a href="https://www.instagram.com/_hnnta.n06_"><img src="./assets/social/instagram.svg" height="38" alt="Instagram" /></a>
   <a href="https://m.me/nhattan.honguyen.5"><img src="./assets/social/messenger.svg" height="38" alt="Message me on Messenger" /></a>
-  <a href="mailto:nhattan787906@gmail.com"><img src="./assets/social/gmail.svg" height="38" alt="Email me on Gmail" /></a>
-  <a href="https://www.linkedin.com/in/hnntan06"><img src="./assets/social/linkedin.svg" height="38" alt="LinkedIn" /></a>
 </p>
 
 <p align="center">
