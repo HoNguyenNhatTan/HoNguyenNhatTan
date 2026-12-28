@@ -68,8 +68,5 @@ This is a study project trained on synthetic calls, so it still needs testing on
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HoNguyenNhatTan/HoNguyenNhatTan/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/HoNguyenNhatTan/HoNguyenNhatTan/output/snake.svg" width="100%" alt="A snake eating my GitHub contribution graph" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/HoNguyenNhatTan/HoNguyenNhatTan/output/network.svg" width="100%" alt="My GitHub contributions shown as a network scan: a packet leaves the firewall and pings each active day" />
 </p>

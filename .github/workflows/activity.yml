@@ -22,14 +22,6 @@ jobs:
       # Actions are pinned to a commit so a moved tag cannot change what runs here.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - name: Contribution snake
-        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg?color_snake=#0f766e&color_dots=#e6ebf2,#b5e6de,#6fcdbf,#2ba597,#0f766e
-            dist/snake-dark.svg?color_snake=#fbbf24&color_dots=#16233d,#1c4a5a,#1f7a7a,#26a899,#5eead4
-
       - name: 3D contribution chart
         uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
         env:
@@ -40,7 +32,7 @@ jobs:
       - name: Loop the 3D chart animation
         run: |
           mkdir "$RUNNER_TEMP/out"
-          cp dist/*.svg profile-3d-contrib/profile-3d.svg "$RUNNER_TEMP/out/"
+          cp profile-3d-contrib/profile-3d.svg "$RUNNER_TEMP/out/"
           python3 .github/scripts/animate_chart.py "$RUNNER_TEMP/out/profile-3d.svg"
 
       - name: Draw the network scan
