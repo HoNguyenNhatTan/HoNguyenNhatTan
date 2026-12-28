@@ -48,7 +48,7 @@ This is a study project trained on synthetic calls, so it still needs testing on
 |---|---|
 | **Security** | Attack detection, authentication hardening, security logging, Burp Suite |
 | **Systems** | Ubuntu, CentOS, Kali Linux, Windows Server, command line and Bash, MySQL/MariaDB setup and hardening |
-| **Networking** | Host-only lab networks, firewall rules, HTTP analysis, Wireshark |
+| **Networking** | Cisco Packet Tracer, host-only lab networks, firewall rules, HTTP analysis, Wireshark |
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="48" alt="Linux" />
@@ -58,6 +58,7 @@ This is a study project trained on synthetic calls, so it still needs testing on
   <img src="https://skillicons.dev/icons?i=windows&theme=dark" height="48" alt="Windows Server" />
   <img src="https://skillicons.dev/icons?i=bash&theme=dark" height="48" alt="Bash" />
   <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="48" alt="MySQL" />
+  <img src="./assets/icons/cisco.svg" height="48" alt="Cisco Packet Tracer" />
 </p>
 
 ## GitHub activity
