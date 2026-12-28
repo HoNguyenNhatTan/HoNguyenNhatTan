@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 372" role="img" aria-labelledby="t">
-  <title id="t">Terminal: I work mostly on Linux, in network security and networking. Open to work.</title>
+  <title id="t">Terminal: I am a student and a cybersecurity learner. Networking, Linux and Windows Server. Exploring ethical hacking and penetration testing.</title>
   <style>
     text{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,"DejaVu Sans Mono",monospace;font-size:19px;white-space:pre}
     @keyframes v1{0%,96%{opacity:1}98.5%,99.5%{opacity:0}100%{opacity:1}}
@@ -24,7 +24,7 @@
     .v6{animation:v6 17.0s linear infinite}
     @keyframes t6{0%,35.29%{opacity:0}36.00%,96%{opacity:1}98.5%,100%{opacity:0}}
     .t6{animation:t6 17.0s linear infinite}
-    @keyframes c6{0%,32.94%{opacity:0;transform:none}33.24%{opacity:1;transform:none}36.47%{opacity:1;transform:none;animation-timing-function:steps(29,end)}48.24%{opacity:1;transform:translateX(330.6px);animation-timing-function:steps(1,end)}50.00%,100%{opacity:0;transform:translateX(330.6px)}}
+    @keyframes c6{0%,32.94%{opacity:0;transform:none}33.24%{opacity:1;transform:none}36.47%{opacity:1;transform:none;animation-timing-function:steps(25,end)}48.24%{opacity:1;transform:translateX(285.0px);animation-timing-function:steps(1,end)}50.00%,100%{opacity:0;transform:translateX(285.0px)}}
     .c6{animation:c6 17.0s linear infinite}
     @keyframes v7{0%,50.59%{opacity:0}51.29%,96%{opacity:1}98.5%,100%{opacity:0}}
     .v7{animation:v7 17.0s linear infinite}
@@ -42,16 +42,16 @@
   <g class="v1"><text x="24" y="80" fill="#5eead4" textLength="250.8">honguyennhattan@lab:~$</text></g>
   <g class="t1"><text x="286.2" y="80" fill="#f1f6fd" textLength="148.2">cat about.txt</text></g>
   <g class="c1" opacity="0"><rect x="286.2" y="60" width="162.2" height="28" fill="#0c1528"/><rect x="286.2" y="64" width="11" height="21" fill="#f1f6fd"/></g>
-  <g class="v2"><text x="24" y="110" fill="#c3d0e3" textLength="672.6">I work mostly on Linux, in network security and networking.</text></g>
-  <g class="v3"><text x="24" y="138" fill="#c3d0e3" textLength="570.0">I like building the defence as much as testing it.</text></g>
+  <g class="v2"><text x="24" y="110" fill="#c3d0e3" textLength="478.8">I'm a student and a cybersecurity learner.</text></g>
+  <g class="v3"><text x="24" y="138" fill="#c3d0e3" textLength="558.6">I work with networking, Linux and Windows Server.</text></g>
   <g class="v4"><text x="24" y="178" fill="#5eead4" textLength="250.8">honguyennhattan@lab:~$</text></g>
   <g class="t4"><text x="286.2" y="178" fill="#f1f6fd" textLength="148.2">ls ~/projects</text></g>
   <g class="c4" opacity="0"><rect x="286.2" y="158" width="162.2" height="28" fill="#0c1528"/><rect x="286.2" y="162" width="11" height="21" fill="#f1f6fd"/></g>
   <g class="v5"><text x="24" y="208" fill="#fbbf24" textLength="228.0">BruteForceDetection/</text><text x="263.4" y="208" fill="#fbbf24" textLength="205.2"> Vishing-Detector/</text></g>
   <g class="v6"><text x="24" y="248" fill="#5eead4" textLength="250.8">honguyennhattan@lab:~$</text></g>
-  <g class="t6"><text x="286.2" y="248" fill="#f1f6fd" textLength="330.6">systemctl status open-to-work</text></g>
-  <g class="c6" opacity="0"><rect x="286.2" y="228" width="344.6" height="28" fill="#0c1528"/><rect x="286.2" y="232" width="11" height="21" fill="#f1f6fd"/></g>
-  <g class="v7"><text x="24" y="278" fill="#4ade80" textLength="11.4">●</text><text x="46.8" y="278" fill="#c3d0e3" textLength="535.8">cybersecurity, Linux administration, networking</text></g>
+  <g class="t6"><text x="286.2" y="248" fill="#f1f6fd" textLength="285.0">systemctl status learning</text></g>
+  <g class="c6" opacity="0"><rect x="286.2" y="228" width="299.0" height="28" fill="#0c1528"/><rect x="286.2" y="232" width="11" height="21" fill="#f1f6fd"/></g>
+  <g class="v7"><text x="24" y="278" fill="#4ade80" textLength="11.4">●</text><text x="46.8" y="278" fill="#c3d0e3" textLength="558.6">exploring ethical hacking and penetration testing</text></g>
   <g class="v8"><text x="24" y="306" fill="#c3d0e3" textLength="102.6">  Active:</text><text x="138" y="306" fill="#4ade80" textLength="182.4">active (running)</text></g>
   <g class="v9"><text x="24" y="346" fill="#5eead4" textLength="250.8">honguyennhattan@lab:~$</text></g>
   <g class="v9"><rect class="cur" x="286.2" y="330" width="11" height="21" fill="#f1f6fd"/></g>

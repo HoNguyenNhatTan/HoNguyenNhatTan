@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Hồ Nguyễn Nhật Tân. Cybersecurity, Linux and Networking. Ho Chi Minh City, Vietnam." />
+  <img src="./assets/header.svg" width="100%" alt="Hồ Nguyễn Nhật Tân. Cybersecurity learner. Networking, Linux and Windows Server. Ho Chi Minh City, Vietnam." />
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="I work mostly on Linux, in network security and networking. I like building the defence as much as testing it. Open to work in cybersecurity, Linux administration and networking." />
+  <img src="./assets/terminal.svg" width="100%" alt="I'm a student and a cybersecurity learner. I work with networking, Linux and Windows Server. I'm exploring ethical hacking and penetration testing." />
 </p>
 
 ## Projects
