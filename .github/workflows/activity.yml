@@ -43,6 +43,12 @@ jobs:
           cp dist/*.svg profile-3d-contrib/profile-3d.svg "$RUNNER_TEMP/out/"
           python3 .github/scripts/animate_chart.py "$RUNNER_TEMP/out/profile-3d.svg"
 
+      - name: Draw the network scan
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+        run: python3 .github/scripts/network_map.py "$RUNNER_TEMP/out/network.svg"
+
       - name: Publish to the output branch
         run: |
           git config user.name "github-actions[bot]"
