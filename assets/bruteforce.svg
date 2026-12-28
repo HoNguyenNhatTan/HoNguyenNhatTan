@@ -12,7 +12,6 @@
     .mark{animation:risk 6.4s ease-in-out infinite}
     @keyframes risk{0%,8%{transform:translateX(-738px)}30%{transform:translateX(-410px)}50%{transform:translateX(-164px)}68%,92%{transform:translateX(0)}100%{transform:translateX(-738px)}}
     .lbl{font-size:14px;fill:#a9bbd3}
-    @media (prefers-reduced-motion:reduce){.step rect,.mark{animation:none}}
   </style>
   <rect width="880" height="330" rx="12" fill="#0c1528"/>
   <g class="sans">

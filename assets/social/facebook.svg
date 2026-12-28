@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="52" viewBox="0 0 190 52" role="img" aria-labelledby="t">
+  <title id="t">Facebook</title>
+  <defs>
+    <linearGradient id="g"><stop offset="0" stop-color="#1266d8"/><stop offset="1" stop-color="#1877f2"/></linearGradient>
+    <linearGradient id="s"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="c"><rect width="190" height="52" rx="10"/></clipPath>
+  </defs>
+  <style>
+    .shine{animation:shine 4.5s ease-in-out 0s infinite both}
+    .logo{transform-box:fill-box;transform-origin:center;animation:hop 4.5s ease-in-out 0s infinite both}
+    @keyframes shine{0%{transform:translateX(-80px)}32%,100%{transform:translateX(270px)}}
+    @keyframes hop{0%,30%,100%{transform:none}8%{transform:scale(1.18) rotate(-8deg)}18%{transform:scale(1.08) rotate(6deg)}}
+  </style>
+  <rect width="190" height="52" rx="10" fill="url(#g)"/>
+  <g clip-path="url(#c)"><g class="shine"><rect width="60" height="52" fill="url(#s)" transform="skewX(-18)"/></g></g>
+  <g transform="translate(20 14)"><path class="logo" fill="#fff" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></g>
+  <text x="58" y="33" fill="#fff" font-size="19" font-weight="600" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif">Facebook</text>
+</svg>

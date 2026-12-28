@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 270" role="img" aria-labelledby="t d">
-  <title id="t">Hồ Nguyễn Nhật Tân, Cybersecurity, Systems and Networking</title>
+  <title id="t">Hồ Nguyễn Nhật Tân, Cybersecurity, Linux and Networking</title>
   <desc id="d">A small network: normal traffic passes the firewall to three servers, a hostile packet is stopped at the firewall.</desc>
   <style>
     .sans{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
@@ -14,18 +14,19 @@
     .p3{animation:p3 5s linear 3.2s infinite both}
     .hostile{animation:hostile 5s linear .8s infinite both}
     .alarm{opacity:0;animation:alarm 5s linear .8s infinite both}
+    .led{animation:led 1.4s steps(1) infinite}
+    @keyframes led{0%{opacity:1}55%{opacity:.2}70%{opacity:1}85%{opacity:.3}}
     @keyframes p1{0%{transform:translate(0,0);opacity:1}25%{transform:translate(110px,0)}48%{transform:translate(205px,0)}72%{transform:translate(285px,-75px);opacity:1}76%,100%{transform:translate(285px,-75px);opacity:0}}
     @keyframes p2{0%{transform:translate(0,0);opacity:1}25%{transform:translate(110px,0)}48%{transform:translate(205px,0)}72%{transform:translate(285px,0);opacity:1}76%,100%{transform:translate(285px,0);opacity:0}}
     @keyframes p3{0%{transform:translate(0,0);opacity:1}25%{transform:translate(110px,0)}48%{transform:translate(205px,0)}72%{transform:translate(285px,75px);opacity:1}76%,100%{transform:translate(285px,75px);opacity:0}}
     @keyframes hostile{0%{transform:translate(0,0);opacity:1}20%{transform:translate(82px,0);opacity:1}30%,100%{transform:translate(82px,0);opacity:0}}
     @keyframes alarm{0%,18%{opacity:0}22%,34%{opacity:1}48%,100%{opacity:0}}
-    @media (prefers-reduced-motion:reduce){.p1,.p2,.p3,.hostile,.alarm{animation:none}}
   </style>
   <rect width="880" height="270" rx="12" fill="#0c1528"/>
 
   <g class="sans">
     <text x="40" y="112" font-size="40" font-weight="700" fill="#f1f6fd">Hồ Nguyễn Nhật Tân</text>
-    <text x="40" y="150" font-size="20" fill="#5eead4">Cybersecurity, Systems and Networking</text>
+    <text x="40" y="150" font-size="20" fill="#5eead4">Cybersecurity, Linux and Networking</text>
     <text x="40" y="182" font-size="16" fill="#a9bbd3">Ho Chi Minh City, Vietnam</text>
   </g>
 
@@ -50,8 +51,10 @@
     <rect class="node" x="796" y="38" width="44" height="44" rx="8"/>
     <rect class="node" x="796" y="113" width="44" height="44" rx="8"/>
     <rect class="node" x="796" y="188" width="44" height="44" rx="8"/>
-    <path class="ico" d="M806 54h24M806 66h24M806 129h24M806 141h24M806 204h24M806 216h24"/>
+    <path class="ico" d="M806 54h16M806 66h16M806 129h16M806 141h16M806 204h16M806 216h16"/>
   </g>
+
+  <circle class="led" style="animation-delay:0.00s" cx="830" cy="54" r="2.4" fill="#4ade80"/><circle class="led" style="animation-delay:0.37s" cx="830" cy="66" r="2.4" fill="#fbbf24"/><circle class="led" style="animation-delay:0.74s" cx="830" cy="129" r="2.4" fill="#4ade80"/><circle class="led" style="animation-delay:1.11s" cx="830" cy="141" r="2.4" fill="#fbbf24"/><circle class="led" style="animation-delay:0.08s" cx="830" cy="204" r="2.4" fill="#4ade80"/><circle class="led" style="animation-delay:0.45s" cx="830" cy="216" r="2.4" fill="#fbbf24"/>
 
   <g class="mono" text-anchor="middle">
     <text x="530" y="182">internet</text>

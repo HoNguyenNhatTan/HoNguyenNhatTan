@@ -10,7 +10,6 @@
     @keyframes d{0%,45%{transform:translateX(22px)}58%,96%{transform:none}100%{transform:translateX(22px)}}
     .e{animation:e 6s ease-in-out infinite}
     @keyframes e{0%,72%{transform:translateX(22px)}84%,96%{transform:none}100%{transform:translateX(22px)}}
-    @media (prefers-reduced-motion:reduce){.a,.c,.d,.e{animation:none}}
   </style>
   <rect width="880" height="190" rx="12" fill="#0c1528"/>
   <g class="sans">

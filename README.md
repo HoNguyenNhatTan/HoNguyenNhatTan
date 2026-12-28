@@ -1,11 +1,15 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Hồ Nguyễn Nhật Tân. Cybersecurity, Systems and Networking. Ho Chi Minh City, Vietnam." />
+  <img src="./assets/header.svg" width="100%" alt="Hồ Nguyễn Nhật Tân. Cybersecurity, Linux and Networking. Ho Chi Minh City, Vietnam." />
 </p>
 
-I work on network security, systems and networking, and I like building the defence as much as testing it. My main project is a login system that recognises password attacks and shuts them down. **I'm open to work in cybersecurity, system administration and networking.**
+<p align="center">
+  <a href="https://www.facebook.com/nhattan.honguyen.5"><img src="./assets/social/facebook.svg" height="48" alt="Facebook" /></a>
+  <a href="https://www.instagram.com/_hnnta.n06_"><img src="./assets/social/instagram.svg" height="48" alt="Instagram" /></a>
+  <a href="https://m.me/nhattan.honguyen.5"><img src="./assets/social/messenger.svg" height="48" alt="Message me on Messenger" /></a>
+</p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="Focus: network security, ethical hacking and penetration testing; Windows and Linux labs, service hardening and logging; isolated lab networks, firewall rules and HTTP traffic." />
+  <img src="./assets/terminal.svg" width="100%" alt="I work mostly on Linux, in network security and networking. I like building the defence as much as testing it. Open to work in cybersecurity, Linux administration and networking." />
 </p>
 
 ## Projects
@@ -33,12 +37,12 @@ I work on network security, systems and networking, and I like building the defe
 
 | Area | What I use |
 |---|---|
-| **Security** | Attack detection, authentication hardening, security logging, Burp Suite, Kali Linux |
-| **Systems** | Windows, Linux, PowerShell, MySQL/MariaDB setup and hardening |
-| **Networking** | Host-only lab networks, Windows Firewall rules, HTTP analysis, Wireshark |
+| **Security** | Attack detection, authentication hardening, security logging, Burp Suite |
+| **Linux** | Kali Linux, command line and Bash, MySQL/MariaDB setup and hardening |
+| **Networking** | Host-only lab networks, firewall rules, HTTP analysis, Wireshark |
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kali,linux,windows,powershell,mysql&theme=dark" alt="Kali Linux, Linux, Windows, PowerShell, MySQL" />
+  <img src="https://skillicons.dev/icons?i=linux,kali,bash,mysql&theme=dark" alt="Linux, Kali Linux, Bash, MySQL" />
 </p>
 
 ## GitHub activity
