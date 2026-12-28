@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 270" role="img" aria-labelledby="t d">
-  <title id="t">Hồ Nguyễn Nhật Tân, Cybersecurity learner. Networking, Linux and Windows Server</title>
+  <title id="t">Hồ Nguyễn Nhật Tân, Cybersecurity learner. Networking, Linux and Windows Server. Exploring ethical hacking and penetration testing</title>
   <desc id="d">A small network: normal traffic passes the firewall to three servers, a hostile packet is stopped at the firewall.</desc>
   <style>
     .sans{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
@@ -25,10 +25,11 @@
   <rect width="880" height="270" rx="12" fill="#0c1528"/>
 
   <g class="sans">
-    <text x="40" y="102" font-size="40" font-weight="700" fill="#f1f6fd">Hồ Nguyễn Nhật Tân</text>
-    <text x="40" y="139" font-size="21" font-weight="600" fill="#5eead4">Cybersecurity learner</text>
-    <text x="40" y="168" font-size="18" fill="#dbe6f5">Networking, Linux &amp; Windows Server</text>
-    <text x="40" y="198" font-size="16" fill="#a9bbd3">Ho Chi Minh City, Vietnam</text>
+    <text x="40" y="92" font-size="40" font-weight="700" fill="#f1f6fd">Hồ Nguyễn Nhật Tân</text>
+    <text x="40" y="128" font-size="21" font-weight="600" fill="#5eead4">Cybersecurity learner</text>
+    <text x="40" y="157" font-size="17" fill="#dbe6f5">Networking, Linux &amp; Windows Server</text>
+    <text x="40" y="182" font-size="17" fill="#dbe6f5">Exploring Ethical Hacking and Penetration Testing</text>
+    <text x="40" y="214" font-size="15" fill="#a9bbd3">Ho Chi Minh City, Vietnam</text>
   </g>
 
   <path class="link" d="M530 135H735M735 135L815 60M735 135H815M735 135L815 210"/>

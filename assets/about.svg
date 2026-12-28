@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 372" role="img" aria-labelledby="t">
-  <title id="t">Terminal: I am a student and a cybersecurity learner. Networking, Linux and Windows Server. Exploring ethical hacking and penetration testing.</title>
+  <title id="t">Terminal: I am a student and a cybersecurity learner. Learning networking, Linux and Windows Server. Exploring ethical hacking and penetration testing.</title>
   <style>
     text{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,"DejaVu Sans Mono",monospace;font-size:19px;white-space:pre}
     @keyframes v1{0%,96%{opacity:1}98.5%,99.5%{opacity:0}100%{opacity:1}}
@@ -43,7 +43,7 @@
   <g class="t1"><text x="286.2" y="80" fill="#f1f6fd" textLength="148.2">cat about.txt</text></g>
   <g class="c1" opacity="0"><rect x="286.2" y="60" width="162.2" height="28" fill="#0c1528"/><rect x="286.2" y="64" width="11" height="21" fill="#f1f6fd"/></g>
   <g class="v2"><text x="24" y="110" fill="#c3d0e3" textLength="478.8">I'm a student and a cybersecurity learner.</text></g>
-  <g class="v3"><text x="24" y="138" fill="#c3d0e3" textLength="558.6">I work with networking, Linux and Windows Server.</text></g>
+  <g class="v3"><text x="24" y="138" fill="#c3d0e3" textLength="570.0">I'm learning networking, Linux and Windows Server.</text></g>
   <g class="v4"><text x="24" y="178" fill="#5eead4" textLength="250.8">honguyennhattan@lab:~$</text></g>
   <g class="t4"><text x="286.2" y="178" fill="#f1f6fd" textLength="148.2">ls ~/projects</text></g>
   <g class="c4" opacity="0"><rect x="286.2" y="158" width="162.2" height="28" fill="#0c1528"/><rect x="286.2" y="162" width="11" height="21" fill="#f1f6fd"/></g>
