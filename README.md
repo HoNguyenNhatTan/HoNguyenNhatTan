@@ -36,10 +36,9 @@ I work on network security, systems and networking, and I like building the defe
 | **Security** | Attack detection, authentication hardening, security logging, Burp Suite, Kali Linux |
 | **Systems** | Windows, Linux, PowerShell, MySQL/MariaDB setup and hardening |
 | **Networking** | Host-only lab networks, Windows Firewall rules, HTTP analysis, Wireshark |
-| **Development** | Python, Flask, SQLAlchemy, pytest, HTML, CSS, JavaScript, Git |
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kali,linux,windows,powershell,python,flask,mysql,html,css,js,git,github&theme=dark" alt="Kali Linux, Linux, Windows, PowerShell, Python, Flask, MySQL, HTML, CSS, JavaScript, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=kali,linux,windows,powershell,mysql&theme=dark" alt="Kali Linux, Linux, Windows, PowerShell, MySQL" />
 </p>
 
 ## GitHub activity
