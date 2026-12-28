@@ -29,11 +29,18 @@
 
 <br />
 
-<a href="https://github.com/HoNguyenNhatTan/DSA">
-  <img src="./assets/dsa.svg" width="100%" alt="Data Structures and Algorithms: more than 300 exercise files in Python" />
+<a href="https://github.com/HoNguyenNhatTan/Vishing-Detector">
+  <img src="./assets/vishing.svg" width="100%" alt="VishGuard: spots voice scams during a call and explains why" />
 </a>
 
-**[DSA](https://github.com/HoNguyenNhatTan/DSA)** collects my data structures and algorithms practice, organised by topic.
+**[Vishing-Detector](https://github.com/HoNguyenNhatTan/Vishing-Detector)** helps bank and call centre staff recognise phone scams while the call is still going. It is built with Python (FastAPI), PHP and MySQL.
+
+- **Listens** to a microphone or audio file, turns Vietnamese speech into text with Whisper and checks the voice signal.
+- **Scores** the risk from 0 to 100 and shows the reasons, so the staff member makes the final decision.
+- **Keeps working** when the AI service is down by switching to keyword rules in the browser.
+- **Protects privacy** by masking personal data and never saving the audio.
+
+This is a study project trained on synthetic calls, so it still needs testing on real ones.
 
 ## Skills
 

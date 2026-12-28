@@ -47,7 +47,7 @@
   <g class="v4"><text x="24" y="178" fill="#5eead4" textLength="250.8">honguyennhattan@lab:~$</text></g>
   <g class="t4"><text x="286.2" y="178" fill="#f1f6fd" textLength="148.2">ls ~/projects</text></g>
   <g class="c4" opacity="0"><rect x="286.2" y="158" width="162.2" height="28" fill="#0c1528"/><rect x="286.2" y="162" width="11" height="21" fill="#f1f6fd"/></g>
-  <g class="v5"><text x="24" y="208" fill="#fbbf24" textLength="228.0">BruteForceDetection/</text><text x="263.4" y="208" fill="#fbbf24" textLength="57.0"> DSA/</text></g>
+  <g class="v5"><text x="24" y="208" fill="#fbbf24" textLength="228.0">BruteForceDetection/</text><text x="263.4" y="208" fill="#fbbf24" textLength="205.2"> Vishing-Detector/</text></g>
   <g class="v6"><text x="24" y="248" fill="#5eead4" textLength="250.8">honguyennhattan@lab:~$</text></g>
   <g class="t6"><text x="286.2" y="248" fill="#f1f6fd" textLength="330.6">systemctl status open-to-work</text></g>
   <g class="c6" opacity="0"><rect x="286.2" y="228" width="344.6" height="28" fill="#0c1528"/><rect x="286.2" y="232" width="11" height="21" fill="#f1f6fd"/></g>
