@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Hồ Nguyễn Nhật Tân. Cybersecurity learner. Networking, Linux and Windows Server. Exploring ethical hacking and penetration testing. Ho Chi Minh City, Vietnam." />
+  <img src="./assets/bio.svg" width="100%" alt="Hồ Nguyễn Nhật Tân. Cybersecurity learner. Networking, Linux and Windows Server. Exploring ethical hacking and penetration testing. Ho Chi Minh City, Vietnam." />
 </p>
 
 <p align="center">
