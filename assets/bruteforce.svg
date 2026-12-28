@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" role="img" aria-labelledby="t d">
+  <title id="t">BruteForce Shield: a login system that detects and blocks password attacks</title>
+  <desc id="d">Each login passes through rate limit, IP block, CSRF, delay, account lock, CAPTCHA, bcrypt and detection. Failed logins are scored from 0 to 100: medium at 40, high at 70, critical at 90, where the IP is blocked.</desc>
+  <style>
+    .sans{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
+    .step rect{fill:#13203a;stroke:#3d547c;stroke-width:1.5}
+    .step text{fill:#dbe6f5;font-size:14px;text-anchor:middle}
+    .step rect{animation:scan 6.4s linear infinite}
+    .s2 rect{animation-delay:.5s}.s3 rect{animation-delay:1s}.s4 rect{animation-delay:1.5s}
+    .s5 rect{animation-delay:2s}.s6 rect{animation-delay:2.5s}.s7 rect{animation-delay:3s}.s8 rect{animation-delay:3.5s}
+    @keyframes scan{0%{stroke:#3d547c}3%,9%{stroke:#2dd4bf}16%,100%{stroke:#3d547c}}
+    .mark{animation:risk 6.4s ease-in-out infinite}
+    @keyframes risk{0%,8%{transform:translateX(-738px)}30%{transform:translateX(-410px)}50%{transform:translateX(-164px)}68%,92%{transform:translateX(0)}100%{transform:translateX(-738px)}}
+    .lbl{font-size:14px;fill:#a9bbd3}
+    @media (prefers-reduced-motion:reduce){.step rect,.mark{animation:none}}
+  </style>
+  <rect width="880" height="330" rx="12" fill="#0c1528"/>
+  <g class="sans">
+    <text x="30" y="50" font-size="27" font-weight="700" fill="#f1f6fd">BruteForce Shield</text>
+    <text x="30" y="78" font-size="17" fill="#b4c4da">A login system that detects and blocks password attacks</text>
+
+    <text class="lbl" x="30" y="118">Every login request goes through</text>
+    <g class="step s1"><rect x="30" y="130" width="96" height="44" rx="7"/><text x="78" y="157">Rate limit</text></g>
+    <g class="step s2"><rect x="133" y="130" width="96" height="44" rx="7"/><text x="181" y="157">IP block</text></g>
+    <g class="step s3"><rect x="236" y="130" width="96" height="44" rx="7"/><text x="284" y="157">CSRF</text></g>
+    <g class="step s4"><rect x="339" y="130" width="96" height="44" rx="7"/><text x="387" y="157">Delay</text></g>
+    <g class="step s5"><rect x="442" y="130" width="96" height="44" rx="7"/><text x="490" y="157">Lock check</text></g>
+    <g class="step s6"><rect x="545" y="130" width="96" height="44" rx="7"/><text x="593" y="157">CAPTCHA</text></g>
+    <g class="step s7"><rect x="648" y="130" width="96" height="44" rx="7"/><text x="696" y="157">bcrypt</text></g>
+    <g class="step s8"><rect x="751" y="130" width="99" height="44" rx="7"/><text x="800" y="157">Detection</text></g>
+
+    <text class="lbl" x="30" y="220">Risk score after a failed login</text>
+    <rect x="30" y="238" width="326" height="12" fill="#2b6f78"/>
+    <rect x="358" y="238" width="244" height="12" fill="#b7862a"/>
+    <rect x="604" y="238" width="162" height="12" fill="#d9663f"/>
+    <rect x="768" y="238" width="82" height="12" fill="#e5484d"/>
+    <path class="mark" d="M768 235l-7-11h14z" fill="#f1f6fd"/>
+    <g class="lbl">
+      <text x="30" y="274">0</text>
+      <text x="358" y="274">40 medium</text>
+      <text x="604" y="274">70 high</text>
+      <text x="768" y="274">90 critical</text>
+      <text x="850" y="306" text-anchor="end" fill="#fda4af" style="fill:#fda4af">At critical, the IP is blocked</text>
+    </g>
+  </g>
+</svg>

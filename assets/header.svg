@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 270" role="img" aria-labelledby="t d">
+  <title id="t">Hồ Nguyễn Nhật Tân, Cybersecurity, Systems and Networking</title>
+  <desc id="d">A small network: normal traffic passes the firewall to three servers, a hostile packet is stopped at the firewall.</desc>
+  <style>
+    .sans{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;font-size:13px;fill:#93a7c1}
+    .link{stroke:#35496a;stroke-width:2;fill:none}
+    .node{fill:#13203a;stroke:#4a6390;stroke-width:1.5}
+    .ico{stroke:#dbe6f5;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .ok{fill:#2dd4bf}
+    .bad{fill:#fb7185}
+    .p1{animation:p1 5s linear infinite}
+    .p2{animation:p2 5s linear 1.6s infinite both}
+    .p3{animation:p3 5s linear 3.2s infinite both}
+    .hostile{animation:hostile 5s linear .8s infinite both}
+    .alarm{opacity:0;animation:alarm 5s linear .8s infinite both}
+    @keyframes p1{0%{transform:translate(0,0);opacity:1}25%{transform:translate(110px,0)}48%{transform:translate(205px,0)}72%{transform:translate(285px,-75px);opacity:1}76%,100%{transform:translate(285px,-75px);opacity:0}}
+    @keyframes p2{0%{transform:translate(0,0);opacity:1}25%{transform:translate(110px,0)}48%{transform:translate(205px,0)}72%{transform:translate(285px,0);opacity:1}76%,100%{transform:translate(285px,0);opacity:0}}
+    @keyframes p3{0%{transform:translate(0,0);opacity:1}25%{transform:translate(110px,0)}48%{transform:translate(205px,0)}72%{transform:translate(285px,75px);opacity:1}76%,100%{transform:translate(285px,75px);opacity:0}}
+    @keyframes hostile{0%{transform:translate(0,0);opacity:1}20%{transform:translate(82px,0);opacity:1}30%,100%{transform:translate(82px,0);opacity:0}}
+    @keyframes alarm{0%,18%{opacity:0}22%,34%{opacity:1}48%,100%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.p1,.p2,.p3,.hostile,.alarm{animation:none}}
+  </style>
+  <rect width="880" height="270" rx="12" fill="#0c1528"/>
+
+  <g class="sans">
+    <text x="40" y="112" font-size="40" font-weight="700" fill="#f1f6fd">Hồ Nguyễn Nhật Tân</text>
+    <text x="40" y="150" font-size="20" fill="#5eead4">Cybersecurity, Systems and Networking</text>
+    <text x="40" y="182" font-size="16" fill="#a9bbd3">Ho Chi Minh City, Vietnam</text>
+  </g>
+
+  <path class="link" d="M530 135H735M735 135L815 60M735 135H815M735 135L815 210"/>
+  <circle class="bad hostile" cx="530" cy="135" r="6"/>
+  <circle class="ok p1" cx="530" cy="135" r="5"/>
+  <circle class="ok p2" cx="530" cy="135" r="5"/>
+  <circle class="ok p3" cx="530" cy="135" r="5"/>
+
+  <circle class="node" cx="530" cy="135" r="24"/>
+  <path class="ico" d="M516 135h28M530 121c-9 8-9 20 0 28c9-8 9-20 0-28"/>
+  <circle class="ico" cx="530" cy="135" r="14"/>
+
+  <rect class="node" x="614" y="109" width="52" height="52" rx="8"/>
+  <path class="ico" d="M640 119l14 5v10c0 9-6 14-14 18c-8-4-14-9-14-18v-10z"/>
+  <rect class="alarm" x="610" y="105" width="60" height="60" rx="11" fill="none" stroke="#fb7185" stroke-width="3"/>
+
+  <rect class="node" x="709" y="113" width="52" height="44" rx="8"/>
+  <path class="ico" d="M720 129h28l-5-5M750 142h-28l5 5"/>
+
+  <g>
+    <rect class="node" x="796" y="38" width="44" height="44" rx="8"/>
+    <rect class="node" x="796" y="113" width="44" height="44" rx="8"/>
+    <rect class="node" x="796" y="188" width="44" height="44" rx="8"/>
+    <path class="ico" d="M806 54h24M806 66h24M806 129h24M806 141h24M806 204h24M806 216h24"/>
+  </g>
+
+  <g class="mono" text-anchor="middle">
+    <text x="530" y="182">internet</text>
+    <text x="640" y="182">firewall</text>
+    <text x="735" y="182">switch</text>
+    <text x="818" y="252">servers</text>
+  </g>
+</svg>
