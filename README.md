@@ -6,6 +6,7 @@
   <a href="https://www.facebook.com/nhattan.honguyen.5"><img src="./assets/social/facebook.svg" height="48" alt="Facebook" /></a>
   <a href="https://www.instagram.com/_hnnta.n06_"><img src="./assets/social/instagram.svg" height="48" alt="Instagram" /></a>
   <a href="https://m.me/nhattan.honguyen.5"><img src="./assets/social/messenger.svg" height="48" alt="Message me on Messenger" /></a>
+  <a href="mailto:nhattan787906@gmail.com"><img src="./assets/social/gmail.svg" height="48" alt="Email me on Gmail" /></a>
 </p>
 
 <p align="center">
