@@ -47,11 +47,17 @@ This is a study project trained on synthetic calls, so it still needs testing on
 | Area | What I use |
 |---|---|
 | **Security** | Attack detection, authentication hardening, security logging, Burp Suite |
-| **Linux** | Kali Linux, command line and Bash, MySQL/MariaDB setup and hardening |
+| **Systems** | Ubuntu, CentOS, Kali Linux, Windows Server, command line and Bash, MySQL/MariaDB setup and hardening |
 | **Networking** | Host-only lab networks, firewall rules, HTTP analysis, Wireshark |
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,kali,bash,mysql&theme=dark" alt="Linux, Kali Linux, Bash, MySQL" />
+  <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="48" alt="Linux" />
+  <img src="https://skillicons.dev/icons?i=ubuntu&theme=dark" height="48" alt="Ubuntu" />
+  <img src="./assets/icons/centos.svg" height="48" alt="CentOS" />
+  <img src="https://skillicons.dev/icons?i=kali&theme=dark" height="48" alt="Kali Linux" />
+  <img src="https://skillicons.dev/icons?i=windows&theme=dark" height="48" alt="Windows Server" />
+  <img src="https://skillicons.dev/icons?i=bash&theme=dark" height="48" alt="Bash" />
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="48" alt="MySQL" />
 </p>
 
 ## GitHub activity
